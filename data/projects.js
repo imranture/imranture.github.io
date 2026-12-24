@@ -82,6 +82,46 @@ description: 'A pipeline that reads what people report from the store floor — 
         }
     ]
 },
+    'muscledex': {
+    title: 'MuscleDex: A 3D Exercise Guide You Search by Muscle',
+    subtitle: '105 exercises animated from joint angles and checked by automated tests',
+    primary_image: '/image/muscledex.png',
+    secondary_image: null,
+    links: [
+        { url: 'https://www.imranture.com/muscledex/', text: 'Web App' },
+    ],
+    tags: ['TypeScript', 'React', 'Three.js', 'React Three Fiber', 'GLSL', 'Inverse Kinematics', 'Blender', 'Python', 'Vitest', 'Playwright', 'Capacitor', 'Android'],
+    meta: {
+        type: '3D Exercise Guide',
+        domain: 'Fitness & Exercise Science',
+        focus: 'Procedural 3D Animation'
+    },
+    description: 'MuscleDex is an exercise guide you search by muscle. Tap a muscle on a 3D body and see the exercises that train it, each one played as a 3D rep you can rotate, slow down and scrub, with the working muscles colored. It covers 105 exercises, 20 muscles and 34 muscle heads, and links its muscle tags to 82 published studies. It needs no account and collects no data. The web app is live, and an Android version is in closed testing on Google Play.',
+    sections: [
+        {
+            heading: 'Problem',
+            body: 'People often start from a muscle ("what trains my rear delts?"), while exercise guides tend to start from an exercise name. Two things are also hard for a beginner to judge: whether the listed muscles are right, and whether the demonstration shows good form.<br><br>Animating 105 exercises by hand would not settle the second point. A figure can look fine at a glance while the bar passes through its thighs or its feet slide on the floor.<br><br><strong>Goal:</strong> Let anyone go from a muscle to a correct-looking rep in a few taps, with muscle tags and movements that can be checked instead of taken on trust.'
+        },
+        {
+            heading: 'Approach',
+            body: 'Movements are computed, not motion-captured. Each exercise is a small set of keyframes made of joint angles and contacts: hands on the bar, feet on the floor, back on the bench. An engine I wrote in TypeScript solves those contacts with two-bone inverse kinematics on every frame, so a new variation is mostly a new set of numbers rather than a new animation.<br><br>Because a movement is data, a test can measure it. The same engine runs in the app and in the test suite, which poses the body through each rep and fails if a joint bends too far, a hand leaves the bar or a weight enters the body. The tests also work out which joints do the lifting and compare that with the muscles the exercise claims to train.'
+        },
+        {
+            heading: 'System Architecture',
+            body: 'The project has two halves. An offline pipeline in Blender and Python builds the body, labels its surface by muscle head, and compresses the model to under 1 MB. At runtime, the exercise catalog feeds the animation engine, and Three.js draws the result with a custom shader that colors the muscles. One web build serves both the browser and the Android app.',
+            image: '/image/muscledex-architecture.svg',
+            checklist: [
+                { title: 'Body pipeline', description: 'A scripted Blender build generates the figure, adds a skeleton and labels 34 muscle heads from anatomical landmarks, so the body can be rebuilt with one command.' },
+                { title: 'Animation engine', description: 'Keyframed joint angles plus contact constraints drive barbells, dumbbells, cables, machines and bodyweight moves, with timing that slows down and speeds up like a real rep.' },
+                { title: 'Muscle shader', description: 'Muscle borders, grooves and highlights are drawn in GLSL instead of modeled, which keeps the file small and the edges sharp at any zoom.' },
+                { title: 'Movement tests', description: '680+ automated tests cover joint limits, hand and foot contact, collisions with equipment, balance in standing lifts, and agreement between each movement and its muscle tags.' },
+                { title: 'Checks against real lifters', description: 'Squat, bench press and deadlift angles are tested against ranges from published motion-capture studies. I also compared five lifts with video using MediaPipe, but its own error was too large to serve as a pass mark.' },
+                { title: 'Sourced muscle tags', description: 'Tags are cross-checked against an open exercise dataset, and 90 exercises cite studies on PubMed. The other 15 say that no study was found instead of stretching one to fit.' },
+                { title: 'Private by design', description: 'The app makes no requests outside its own origin, and a browser test enforces it. Favorites stay on the device, and the Android app works offline.' }
+            ]
+        }
+    ]
+},
     'pia-price-intelligence': {
     title: 'PIA: Automated Price Intelligence Dashboard for Turkish Fashion Retail',
     type: 'Price Intelligence Dashboard',
