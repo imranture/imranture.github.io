@@ -44,8 +44,8 @@
 
   <rect x="48" y="300" width="240" height="86" rx="8" fill="#1f2937" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="168.0" y="329.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="600">Exercise catalog</text>
-  <text x="168.0" y="348.0" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">105 exercises · muscle tags</text>
-  <text x="168.0" y="365.0" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">cues · 82 studies</text>
+  <text x="168.0" y="348.0" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">106 exercises · muscle tags</text>
+  <text x="168.0" y="365.0" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">cues · 84 studies</text>
 
   <rect x="380" y="300" width="240" height="86" rx="8" fill="#1f2937" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="500.0" y="329.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="600">Animation engine</text>
@@ -66,7 +66,7 @@
   <rect x="380" y="488" width="240" height="86" rx="8" fill="#1f2937" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="500.0" y="517.0" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="600">React app</text>
   <text x="500.0" y="536.0" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">muscle picker · list · player</text>
-  <text x="500.0" y="553.0" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">no requests outside its origin</text>
+  <text x="500.0" y="553.0" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">no accounts · no analytics</text>
   <path d="M 832 388 L 832 531 L 624 531" fill="none" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
   <text x="728" y="521" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="10.5">rendered view</text>
   <path d="M 168 388 L 168 531 L 376 531" fill="none" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arrowBlue)"/>

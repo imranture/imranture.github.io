@@ -84,7 +84,7 @@ description: 'A pipeline that reads what people report from the store floor — 
 },
     'muscledex': {
     title: 'MuscleDex: A 3D Exercise Guide You Search by Muscle',
-    subtitle: '105 exercises animated from joint angles and checked by automated tests',
+    subtitle: '106 exercises animated from joint angles and checked by automated tests',
     primary_image: '/image/muscledex.png',
     secondary_image: null,
     links: [
@@ -96,11 +96,11 @@ description: 'A pipeline that reads what people report from the store floor — 
         domain: 'Fitness & Exercise Science',
         focus: 'Procedural 3D Animation'
     },
-    description: 'MuscleDex is an exercise guide you search by muscle. Tap a muscle on a 3D body and see the exercises that train it, each one played as a 3D rep you can rotate, slow down and scrub, with the working muscles colored. It covers 105 exercises, 20 muscles and 34 muscle heads, and links its muscle tags to 82 published studies. It needs no account and collects no data. The web app is live, and an Android version is in closed testing on Google Play.',
+    description: 'MuscleDex is an exercise guide you search by muscle. Tap a muscle on a 3D body and see the exercises that train it, each one played as a 3D rep you can rotate, slow down and scrub, with the working muscles colored. It covers 106 exercises, 20 muscles and 34 muscle heads, and links its muscle tags to 84 published studies. It needs no account and collects no data. The web app is live, and an Android version is in closed testing on Google Play.',
     sections: [
         {
             heading: 'Problem',
-            body: 'People often start from a muscle ("what trains my rear delts?"), while exercise guides tend to start from an exercise name. Two things are also hard for a beginner to judge: whether the listed muscles are right, and whether the demonstration shows good form.<br><br>Animating 105 exercises by hand would not settle the second point. A figure can look fine at a glance while the bar passes through its thighs or its feet slide on the floor.<br><br><strong>Goal:</strong> Let anyone go from a muscle to a correct-looking rep in a few taps, with muscle tags and movements that can be checked instead of taken on trust.'
+            body: 'People often start from a muscle ("what trains my rear delts?"), while exercise guides tend to start from an exercise name. Two things are also hard for a beginner to judge: whether the listed muscles are right, and whether the demonstration shows good form.<br><br>Animating 106 exercises by hand would not settle the second point. A figure can look fine at a glance while the bar passes through its thighs or its feet slide on the floor.<br><br><strong>Goal:</strong> Let anyone go from a muscle to a correct-looking rep in a few taps, with muscle tags and movements that can be checked instead of taken on trust.'
         },
         {
             heading: 'Approach',
@@ -114,10 +114,10 @@ description: 'A pipeline that reads what people report from the store floor — 
                 { title: 'Body pipeline', description: 'A scripted Blender build generates the figure, adds a skeleton and labels 34 muscle heads from anatomical landmarks, so the body can be rebuilt with one command.' },
                 { title: 'Animation engine', description: 'Keyframed joint angles plus contact constraints drive barbells, dumbbells, cables, machines and bodyweight moves, with timing that slows down and speeds up like a real rep.' },
                 { title: 'Muscle shader', description: 'Muscle borders, grooves and highlights are drawn in GLSL instead of modeled, which keeps the file small and the edges sharp at any zoom.' },
-                { title: 'Movement tests', description: '680+ automated tests cover joint limits, hand and foot contact, collisions with equipment, balance in standing lifts, and agreement between each movement and its muscle tags.' },
+                { title: 'Movement tests', description: '1,150+ automated tests include checks on joint limits, hand and foot contact, collisions with equipment, balance in standing lifts, and agreement between each movement and its muscle tags.' },
                 { title: 'Checks against real lifters', description: 'Squat, bench press and deadlift angles are tested against ranges from published motion-capture studies. I also compared five lifts with video using MediaPipe, but its own error was too large to serve as a pass mark.' },
-                { title: 'Sourced muscle tags', description: 'Tags are cross-checked against an open exercise dataset, and 90 exercises cite studies on PubMed. The other 15 say that no study was found instead of stretching one to fit.' },
-                { title: 'Private by design', description: 'The app makes no requests outside its own origin, and a browser test enforces it. Favorites stay on the device, and the Android app works offline.' }
+                { title: 'Sourced muscle tags', description: 'Tags are cross-checked against an open exercise dataset, and 91 exercises cite studies on PubMed. The other 15 show no source instead of stretching a study to fit.' },
+                { title: 'Private by design', description: 'There are no accounts or analytics, and favorites stay on the device. The web app makes no requests outside its own origin, and a browser test enforces it. The Android app works offline; its only outside request asks Google Play whether an update is available.' }
             ]
         }
     ]
