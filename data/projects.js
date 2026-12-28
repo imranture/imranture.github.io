@@ -109,7 +109,7 @@ description: 'A pipeline that reads what people report from the store floor — 
         {
             heading: 'System Architecture',
             body: 'The project has two halves. An offline pipeline in Blender and Python builds the body, labels its surface by muscle head, and compresses the model to under 1 MB. At runtime, the exercise catalog feeds the animation engine, and Three.js draws the result with a custom shader that colors the muscles. One web build serves both the browser and the Android app.',
-            image: '/image/muscledex-architecture.svg?v=2',
+            image: '/image/muscledex-architecture.svg',
             checklist: [
                 { title: 'Body pipeline', description: 'A scripted Blender build generates the figure, adds a skeleton and labels 34 muscle heads from anatomical landmarks, so the body can be rebuilt with one command.' },
                 { title: 'Animation engine', description: 'Keyframed joint angles plus contact constraints drive barbells, dumbbells, cables, machines and bodyweight moves, with timing that slows down and speeds up like a real rep.' },
