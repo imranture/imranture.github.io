@@ -82,13 +82,15 @@ description: 'A pipeline that reads what people report from the store floor — 
         }
     ]
 },
-    'muscledex': {
-    title: 'MuscleDex: A 3D Exercise Guide You Search by Muscle',
-    subtitle: '106 exercises animated from joint angles and checked by automated tests',
-    primary_image: '/image/muscledex.png',
+    'musclepick': {
+    title: 'MusclePick: A 3D Exercise Guide Sorted by Muscle',
+    metaDescription: 'How I built MusclePick, a free 3D exercise guide sorted by muscle: computed animations, a Blender body pipeline and 1,150+ automated tests.',
+    appCategory: 'HealthApplication',
+    subtitle: '100+ exercises animated from joint angles and checked by automated tests',
+    primary_image: '/image/musclepick.png',
     secondary_image: null,
     links: [
-        { url: 'https://www.imranture.com/muscledex/', text: 'Web App' },
+        { url: 'https://musclepick.app/', text: 'Web App' },
     ],
     tags: ['TypeScript', 'React', 'Three.js', 'React Three Fiber', 'GLSL', 'Inverse Kinematics', 'Blender', 'Python', 'Vitest', 'Playwright', 'Capacitor', 'Android'],
     meta: {
@@ -96,11 +98,11 @@ description: 'A pipeline that reads what people report from the store floor — 
         domain: 'Fitness & Exercise Science',
         focus: 'Procedural 3D Animation'
     },
-    description: 'MuscleDex is an exercise guide you search by muscle. Tap a muscle on a 3D body and see the exercises that train it, each one played as a 3D rep you can rotate, slow down and scrub, with the working muscles colored. It covers 106 exercises, 20 muscles and 34 muscle heads, and links its muscle tags to 84 published studies. It needs no account and collects no data. The web app is live, and an Android version is in closed testing on Google Play.',
+    description: 'MusclePick is an exercise guide sorted by muscle. Tap a muscle on a 3D body and see the exercises that train it, each one played as a 3D rep you can rotate, slow down and scrub, with the working muscles colored. It covers 100+ exercises, 20 muscles and 34 muscle heads, and links its muscle tags to 84 published studies. It needs no account and collects no data. The web app is live, and an Android version is coming soon to Google Play. The project was called MuscleDex until December 2026.',
     sections: [
         {
             heading: 'Problem',
-            body: 'People often start from a muscle ("what trains my rear delts?"), while exercise guides tend to start from an exercise name. Two things are also hard for a beginner to judge: whether the listed muscles are right, and whether the demonstration shows good form.<br><br>Animating 106 exercises by hand would not settle the second point. A figure can look fine at a glance while the bar passes through its thighs or its feet slide on the floor.<br><br><strong>Goal:</strong> Let anyone go from a muscle to a correct-looking rep in a few taps, with muscle tags and movements that can be checked instead of taken on trust.'
+            body: 'People often start from a muscle ("what trains my rear delts?"), while exercise guides tend to start from an exercise name. Two things are also hard for a beginner to judge: whether the listed muscles are right, and whether the demonstration shows good form.<br><br>Animating 100+ exercises by hand would not settle the second point. A figure can look fine at a glance while the bar passes through its thighs or its feet slide on the floor.<br><br><strong>Goal:</strong> Let anyone go from a muscle to a correct-looking rep in a few taps, with muscle tags and movements that can be checked instead of taken on trust.'
         },
         {
             heading: 'Approach',
@@ -109,7 +111,7 @@ description: 'A pipeline that reads what people report from the store floor — 
         {
             heading: 'System Architecture',
             body: 'The project has two halves. An offline pipeline in Blender and Python builds the body, labels its surface by muscle head, and compresses the model to under 1 MB. At runtime, the exercise catalog feeds the animation engine, and Three.js draws the result with a custom shader that colors the muscles. One web build serves both the browser and the Android app.',
-            image: '/image/muscledex-architecture.svg',
+            image: '/image/musclepick-architecture.svg',
             checklist: [
                 { title: 'Body pipeline', description: 'A scripted Blender build generates the figure, adds a skeleton and labels 34 muscle heads from anatomical landmarks, so the body can be rebuilt with one command.' },
                 { title: 'Animation engine', description: 'Keyframed joint angles plus contact constraints drive barbells, dumbbells, cables, machines and bodyweight moves, with timing that slows down and speeds up like a real rep.' },
